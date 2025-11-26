@@ -1,7 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\sobko\\OneDrive\\Desktop\\Programming\\\u041E\u0406\u041F\u0417\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430 (2)\\lab5\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD71A04-2087-59D8-C4A9-EEB24A613612}|TestLab5\\TestLab5.vcxproj|C:\\Users\\sobko\\OneDrive\\Desktop\\Programming\\\u041E\u0406\u041F\u0417\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430 (2)\\lab5\\TestLab5\\TestLab5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DD71A04-2087-59D8-C4A9-EEB24A613612}|TestLab5\\TestLab5.vcxproj|solutionrelative:TestLab5\\TestLab5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +14,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestLab5.cpp",
+              "DocumentMoniker": "C:\\Users\\sobko\\OneDrive\\Desktop\\Programming\\\u041E\u0406\u041F\u0417\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430 (2)\\lab5\\TestLab5\\TestLab5.cpp",
+              "RelativeDocumentMoniker": "TestLab5\\TestLab5.cpp",
+              "ToolTip": "C:\\Users\\sobko\\OneDrive\\Desktop\\Programming\\\u041E\u0406\u041F\u0417\\\u041D\u043E\u0432\u0430 \u043F\u0430\u043F\u043A\u0430 (2)\\lab5\\TestLab5\\TestLab5.cpp*",
+              "RelativeToolTip": "TestLab5\\TestLab5.cpp*",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T10:47:51.223Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"

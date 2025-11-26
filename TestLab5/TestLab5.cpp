@@ -99,7 +99,7 @@ namespace UnitTestProject
 		{
 			try
 			{
-				checkValidParams(10, 5, 1, 4); // a > b
+				checkValidParams(5, 10, 1, 4); // a > b Зміна значень (10=5, 5=10) Вийнятка немає бути
 				Assert::Fail();
 			}
 			catch (const std::invalid_argument&)
