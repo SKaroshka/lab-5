@@ -1,0 +1,13 @@
+﻿  pch.cpp
+  TestLab5.cpp
+C:\Users\sobko\OneDrive\Desktop\Programming\ОІПЗ\Нова папка (2)\lab5\TestLab5\TestLab5.cpp(18,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/TestLab5.cpp')
+  
+C:\Users\sobko\OneDrive\Desktop\Programming\ОІПЗ\Нова папка (2)\lab5\TestLab5\TestLab5.cpp(27,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/TestLab5.cpp')
+  
+C:\Users\sobko\OneDrive\Desktop\Programming\ОІПЗ\Нова папка (2)\lab5\TestLab5\TestLab5.cpp(37,18): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/TestLab5.cpp')
+  
+     Creating library C:\Users\sobko\OneDrive\Desktop\Programming\ОІПЗ\Нова папка (2)\lab5\x64\Debug\TestLab5.lib and object C:\Users\sobko\OneDrive\Desktop\Programming\ОІПЗ\Нова папка (2)\lab5\x64\Debug\TestLab5.exp
+  TestLab5.vcxproj -> C:\Users\sobko\OneDrive\Desktop\Programming\ОІПЗ\Нова папка (2)\lab5\x64\Debug\TestLab5.dll
